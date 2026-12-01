@@ -24,7 +24,7 @@
 
 ## Project Links & Deliverables
 
-- 🎨 **Figma Design File & Interactive Prototype:** [View on Figma](https://github.com/mohammed5239/Fix-it)
+- 🎨 **Figma Project Folder & Design Files:** [View on Figma](https://www.figma.com/files/folder/671030812)
 
 ---
 
