@@ -24,7 +24,7 @@
 
 ## Project Links & Deliverables
 
-- 🎨 **Figma Design File & Interactive Prototype:** [View on Figma](https://www.figma.com/design/4YbXpmSFUmW9VZA80AsbjX/FIX-IT_UI-project?node-id=407-606&t=GCG3y4EmyF43ArEF-1)
+- 🎨 **Figma Design File & Interactive Prototype:** [View on Figma](https://github.com/mohammed5239/Fix-it)
 
 ---
 
