@@ -24,7 +24,8 @@
 
 ## Project Links & Deliverables
 
-- 🎨 **Figma Project Folder & Design Files:** [View on Figma](https://www.figma.com/files/team/1692238085368157077/folder/671030812?fuid=1432372878448664761)
+- 🧠 **UX Process & User Flow (FigJam):** [View UX Board](https://www.figma.com/board/6ZiP0UkcviYIBFbWC3YivK/process-UX-and-user-flow--FIX-IT_%D9%81%D9%83%D9%90%D8%B3-%D8%A5%D8%AA-project.?node-id=0-1&t=2XsOkEB4ojRkt8vD-1)
+- 🎨 **UI Design System & Interactive Screens (Figma):** [View UI Design](https://www.figma.com/design/4YbXpmSFUmW9VZA80AsbjX/FIX-IT_UI-project?t=2XsOkEB4ojRkt8vD-1)
 - 🖼️ **Behance Case Study:** [View on Behance](https://www.behance.net/gallery/259329669/Fix-it)
 
 ---
