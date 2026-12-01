@@ -24,7 +24,8 @@
 
 ## Project Links & Deliverables
 
-- 🎨 **Figma Project Folder & Design Files:** [View on Figma](https://www.figma.com/files/team/1692238085368157077/folder/671030812?fuid=1380527754380356790)
+- 🎨 **Figma Project Folder & Design Files:** [View on Figma](https://www.figma.com/files/team/1692238085368157077/folder/671030812?fuid=1432372878448664761)
+- 🖼️ **Behance Case Study:** [View on Behance](https://www.behance.net/gallery/259329669/Fix-it)
 
 ---
 
