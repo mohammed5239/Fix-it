@@ -24,7 +24,7 @@
 
 ## Project Links & Deliverables
 
-- 🎨 **Figma Project Folder & Design Files:** [View on Figma](https://www.figma.com/files/folder/671030812)
+- 🎨 **Figma Project Folder & Design Files:** [View on Figma](https://www.figma.com/files/team/1692238085368157077/folder/671030812?fuid=1380527754380356790)
 
 ---
 
